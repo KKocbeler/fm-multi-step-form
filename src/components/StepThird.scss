@@ -1,0 +1,50 @@
+.third {
+    ul {
+        li {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border: 1px solid var(--purple-600);
+            border-radius: .5rem;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            .left {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+                .custom-checkbox {
+                    position: relative;
+                    display: inline-flex;
+                    align-items: center;
+                    cursor: pointer;
+
+                    input {
+                        display: none;
+                    }
+
+                    .checkbox {
+                        width: 1.25rem;
+                        height: 1.25rem;
+                        border: 1px solid var(--purple-600);
+                        border-radius: .25rem;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        background: var(--white);
+                        transition: all 0.2s;
+                    }
+
+                    input:checked + .checkbox {
+                        background: var(--purple-600);
+                    }
+                }
+                .content {
+                    h2 {
+                        text-transform: capitalize;
+                        margin-bottom: .3rem;
+                    }
+                }
+            }
+        }
+    }
+}

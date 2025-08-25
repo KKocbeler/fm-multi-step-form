@@ -1,0 +1,117 @@
+section {
+    h1 {
+        color: var(--blue-950);
+    }
+    > p {
+        margin-top: .5rem;
+        margin-bottom: 1rem;
+        color: var(--grey-500);
+    }
+
+    .plans {
+        .plan {
+            display: flex;
+            gap: 1rem;
+            border: 2px solid var(--grey-500);
+            border-radius: 1rem;
+            padding: 1rem;
+            width: 100%; height: 6rem;
+            transition: all .2s linear;
+            margin-bottom: 1rem;
+            cursor: pointer;
+
+            &.active {
+                border-color: var(--blue-300);
+            }
+
+            &:hover {
+                border-color: var(--purple-600);
+            }
+            img {
+                width: 2.5rem; height: 2.5rem;
+            }
+
+            .plan-body {
+                h2 {
+                    font-size: 1.1rem;
+                    color: var(--blue-950);
+                }
+
+                > div {
+                    margin: .3rem 0;
+                    span {
+                        color: var(--grey-500);
+                    }
+                }
+
+                p {
+                    color: var(--blue-950);
+                }
+            }
+        }
+    }
+
+    .plan-time {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: .5rem;
+        margin-top: 1rem;
+        padding: 1rem 2rem;
+        background-color: var(--blue-100);
+        border-radius: 1rem;
+
+        span {
+            font-weight: 700;
+            color: var(--grey-500);
+            &.active {
+                color: var(--purple-950);
+            }
+        }
+        
+        .plan-changer {
+            width: 2.25rem; height: 1.4rem;
+            padding: .2rem;
+            background-color: var(--blue-950);
+            border-radius: 2rem;
+
+            .dot {
+                width: 1rem; height: 1rem;
+                background-color: var(--white);
+                border-radius: 50%;
+                transition: all .2s linear;
+                &.right {
+                    margin-left: .85rem;
+                }
+            }
+        }
+    }
+
+    .plan-err {
+        text-align: center;
+        margin-top: 1.5rem;
+        color: var(--red-500);
+    }
+
+    @media (min-width: 1100px) {
+        > p {
+            margin-bottom: 3rem;
+        }
+        .plans {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+
+            .plan {
+                margin-bottom: 0;
+                height: 13rem;
+                flex-direction: column;
+
+                .plan-body {
+                    margin-top: auto;
+                }
+            }
+        }
+    }
+}
